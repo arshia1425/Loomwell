@@ -1,4 +1,4 @@
- Loomwell – Fashion E-Commerce Website
+Loomwell – Fashion E-Commerce Website
 
 HTML | CSS | JavaScript
 
