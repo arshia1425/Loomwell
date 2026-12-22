@@ -7,4 +7,4 @@ HTML | CSS | JavaScript
 - Shopping cart with quantity updates and automatic price calculation (saved in localStorage)
 - Basic checkout page with form validation and order confirmation
 
-Run:open`index.html` in a browser.
+Run:open`index.html in a browser.
